@@ -1,0 +1,190 @@
+/* GENERAL */
+body {
+  margin: 0;
+  font-family: Poppins, sans-serif;
+  background: linear-gradient(to bottom right, #eef2ff, #e3eeff);
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(90deg, #4364f7, #6fb1fc);
+  padding: 15px 60px;
+  color: #fff;
+}
+
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: #fff;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  position: relative;
+}
+
+.nav-links a::after {
+  content: '';
+  width: 0;
+  height: 2px;
+  background: white;
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  transition: .3s;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+/* BUTTONS */
+.btn {
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  border: none;
+}
+
+.white {
+  background: #fff;
+  color: #4364f7;
+}
+
+.border {
+  background: transparent;
+  border: 2px solid #fff;
+  color: #fff;
+}
+
+/* SIGNUP SECTION */
+.signup-section {
+  display: flex;
+  margin: 60px auto;
+  width: 85%;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.15);
+  overflow: hidden;
+}
+
+.signup-box {
+  flex: 1;
+  padding: 50px;
+}
+
+.signup-box h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.signup-box input {
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.form-btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(90deg, #4364f7, #6fb1fc);
+  color: #fff;
+  border-radius: 8px;
+  border: none;
+  font-size: 16px;
+  margin-top: 12px;
+  cursor: pointer;
+}
+
+/* RIGHT SIDE IMAGE */
+.welcome-side {
+  flex: 1;
+  background: url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d') center/cover;
+  position: relative;
+  padding: 60px;
+  color: #fff;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(67, 100, 247, 0.7);
+}
+
+.welcome-side h1,
+.welcome-side p {
+  position: relative;
+  z-index: 2;
+}
+
+/* FOOTER */
+.footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 50px 80px;
+  background: #f4f4f4;
+  margin-top: 50px;
+}
+
+.footer-logo {
+  width: 120px;
+}
+
+.social-links img {
+  width: 28px;
+  margin-right: 12px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 60px;
+}
+
+.footer-links h3 {
+  margin-bottom: 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .signup-section {
+    flex-direction: column;
+  }
+  .welcome-side {
+    display: none;
+  }
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .footer {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+}
